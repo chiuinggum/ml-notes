@@ -8,8 +8,8 @@
 2. 提供輸入和對應的標準答案，讓模型知道什麼樣的 input 應該對應到什麼樣的 output。
    - Prediction / forward pass：把 input 丟進目前的模型，得到模型目前產生的 output。
 
-   - **++Loss function / objective function++**：衡量目前模型的 output 和標準答案差多少，我們希望差距越小越好。
+   - **Loss function / objective function**：衡量目前模型的 output 和標準答案差多少，我們希望差距越小越好。
 
-   - **++Optimization++**：根據 loss 調整模型參數，讓下一次的 prediction 更接近標準答案。
+   - **Optimization**：根據 loss 調整模型參數，讓下一次的 prediction 更接近標準答案。
 
 > Training loop：重複 prediction、loss computation 和 optimization，讓模型逐漸在 training data 上做得更好。

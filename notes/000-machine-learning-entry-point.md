@@ -8,13 +8,13 @@
 
 ### 「學習方式」可以根據訓練資料是否有標準答案來分類
 
-- **++Supervised learning++**：訓練資料包含 input 和對應的標準答案，模型學習讓自己的 output 接近標準答案。
+- **Supervised learning**：訓練資料包含 input 和對應的標準答案，模型學習讓自己的 output 接近標準答案。
 
-- **++Unsupervised learning++**：訓練資料沒有標準答案，模型要從資料本身找出結構，例如分群、壓縮表示或資料分布。
+- **Unsupervised learning**：訓練資料沒有標準答案，模型要從資料本身找出結構，例如分群、壓縮表示或資料分布。
 
-- **++Semi-supervised learning++**：訓練資料中只有一部分有標準答案，模型同時利用少量 labeled data 和大量 unlabeled data 學習。
+- **Semi-supervised learning**：訓練資料中只有一部分有標準答案，模型同時利用少量 labeled data 和大量 unlabeled data 學習。
 
-- **++Self-supervised learning++**：資料沒有人工標準答案，但模型會從資料本身自動設計訓練任務，例如遮住文字再預測被遮住的部分。
+- **Self-supervised learning**：資料沒有人工標準答案，但模型會從資料本身自動設計訓練任務，例如遮住文字再預測被遮住的部分。
 
 ### 「學習任務」可以根據函式的輸出型態來區分
 

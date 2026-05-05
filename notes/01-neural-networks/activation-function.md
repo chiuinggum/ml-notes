@@ -3,7 +3,7 @@
 > 如果只有線性轉換，不管疊幾層，本質上仍然只是線性模型。\
 > Activation function 的作用是加入非線性，讓模型能表示更複雜的函式。
 
-- **++Sigmoid activation++**：
+- **Sigmoid activation**：
 
   $$
   a = \sigma(r)=\frac{1}{1+\exp(-r)}
@@ -12,7 +12,7 @@
 
   - 可以把輸入壓縮成類似「程度」或「機率」的值
 
-- **++ReLU activation++**：
+- **ReLU activation**：
 
   $$
   a = \max(0,r)
