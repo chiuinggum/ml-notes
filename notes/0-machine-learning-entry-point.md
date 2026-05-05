@@ -29,7 +29,7 @@
 
 - Structured learning / structured prediction：函式輸出的不是單一數值或單一類別，而是有內部結構的物件
   - Sequence task
-    - Sequence output / seq2seq：輸入一段 sequence，輸出另一段 sequence，例如文字生成、語音辨識、機器翻譯。
+    - [Sequence output / seq2seq](/notes/02-seq2seq)：輸入一段 sequence，輸出另一段 sequence，例如文字生成、語音辨識、機器翻譯。
 
     - Sequence labeling：每個 input position 輸出一個 label，例：詞性標註。輸入 sequence 和輸出 label sequence 長度相同。
 

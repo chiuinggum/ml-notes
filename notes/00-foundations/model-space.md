@@ -32,4 +32,4 @@
 
   - 這種 bias 可以幫助模型不要亂學，但也可能讓模型無法表示真正需要的複雜關係
 
-- 如果資料關係不是線性的，可以選擇更有表達能力的 model family，例如 neural network。
+- 如果資料關係不是線性的，可以選擇更有表達能力的 model family，例如 [neural network](/notes/01-neural-networks/)。

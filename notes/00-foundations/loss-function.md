@@ -24,4 +24,4 @@
 - 不論模型是 linear model 還是 neural network，只要模型有參數，就可以把 loss 寫成參數的函式。
   - Linear model：$L(b,\mathbf{w})$
 
-  - Neural network：$L(\theta)$，其中 $\theta$ 包含所有 weights 和 biases
+  - [Neural network](/notes/01-neural-networks/nerual-network.md)：$L(\theta)$，其中 $\theta$ 包含所有 weights 和 biases

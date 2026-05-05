@@ -56,7 +56,7 @@
 
     - $\mathbf{r}$：每個 hidden unit 的 pre-activation value
 
-  - 通過 activation function：$\mathbf{a} = \sigma(\mathbf{r})$
+  - 通過 [activation function](/notes/01-neural-networks/activation-function.md)：$\mathbf{a} = \sigma(\mathbf{r})$
     - $\sigma$：activation function，例如 sigmoid 或 ReLU
 
     - $\mathbf{a}$：hidden units 的 outputs / activations
